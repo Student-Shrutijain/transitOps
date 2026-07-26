@@ -1,0 +1,15 @@
+{
+  "name": "transitops-root",
+  "version": "1.0.0",
+  "description": "TransitOps Centralized Fleet Management Dashboard (MERN)",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
